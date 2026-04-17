@@ -12,7 +12,10 @@ public interface Factorizer {
      * Method accepts numbers as {@code args} and outputs lines with the
      * number {@code n}, its factors and an indicator whether {@code n} is a
      * prime number.
-     * <p>For example:</p>
+     * <p>
+     * For example:
+     * </p>
+     * 
      * <pre>
      * {@code - n=3 -> [3] (prime number)
      * - n=27 -> [3, 3, 3]
@@ -22,21 +25,25 @@ public interface Factorizer {
      * - n=100000039 -> [100000039] (prime number)
      * }
      * </pre>
+     * 
      * @param args numbers to factorize
      */
     public void run(String[] args);
 
     /**
      * Method accepts a number {@code n} and returns its factors.
+     * 
      * @param n number to factorize
      * @return factors
      */
-    public List<Integer> factorize(Integer n);
+    public List<Integer> factorize(Long n);
 
     /**
      * Return reference to singleton instance of (hidden) implementation class
      * that implements the {@link Factorizer} interface.
-     * @return reference to instance that implements the {@link Factorizer} interface
+     * 
+     * @return reference to instance that implements the {@link Factorizer}
+     *         interface
      */
     static Factorizer getInstance() {
         return FactorizerImpl.getInstance();
