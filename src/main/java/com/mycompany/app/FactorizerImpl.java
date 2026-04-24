@@ -47,6 +47,9 @@ class FactorizerImpl implements Factorizer {
 
     @Override
     public List<Integer> factorize(Long n) {
+
+        if(n < 0) throw new IllegalArgumentException(String.format("illegal negative parameter: %d", n));
+
         List<Integer> result = new ArrayList<>();
 
         if (n == 0L || n == 1)
